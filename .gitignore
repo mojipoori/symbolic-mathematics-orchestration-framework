@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.log
+logs/
+*.backup
+.env
+.env.*
+*.key
+*.pem
+workflow_diagram.mmd
